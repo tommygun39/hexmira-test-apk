@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "packageName": "dev.hexmira.prototype",
-  "versionCode": 7,
-  "versionName": "1.5.1",
-  "apkUrl": "https://github.com/tommygun39/hexmira-test-apk/releases/download/v1.5.1/Hexmira-test-1.5.1.apk",
-  "sha256": "7306d4ad55ede8b959926dad816af29becf24a67567a670f5db033efdcef56f5",
-  "bytes": 34194833
+  "versionCode": 8,
+  "versionName": "1.5.2",
+  "apkUrl": "https://github.com/tommygun39/hexmira-test-apk/releases/download/v1.5.2/Hexmira-test-1.5.2.apk",
+  "sha256": "d53daa0099e504f34dcb19e094492801cf8aacf6f799f6843a0e329b29e4ebac",
+  "bytes": 34467537
 }
